@@ -1,0 +1,203 @@
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.headerContainer {
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 250px;
+    height: 30px
+}
+
+.headerLogoText {
+    color: #F9FAF8;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.headerLinksContainer {
+    display: flex;
+    gap: 15px;
+}
+
+.linkOne, .linkTwo, .linkThree, .heroSubtitle {
+    color: #E5E7EB;
+    font-size: 18px;
+}
+
+.heroContainer {
+    display: flex;
+    background-color: #1F2937;
+    color: #F9FAF8;
+    padding: 70px 250px 50px 250px;
+    justify-content: space-between;
+    height: 300px;
+}
+
+.heroTextContainer {
+    width: 45%;
+    /* border: solid 1px red; */
+    height: 300px;
+}
+
+.heroTitle {
+    margin: 0px;
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.heroImageContainer {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #6d747d;
+    width: 50%;
+    height: 250px;
+    /* border: solid 1px blue; */
+}
+
+.heroSubtitle {
+    margin: 0px 0px 10px 0px;
+}
+
+.heroButton {
+    background-color: #3882F6;
+    color: #F9FAF8;
+    border: none;
+    padding: 8px 30px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+}
+
+.informationContainer {
+    padding: 40px 250px 25px 250px;
+}
+
+.headerInformationText {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+    margin: 0px;
+    text-align: center;
+    
+    
+}
+
+.boxesContainer {
+    display: flex;
+    justify-content: center;
+    margin: 0px;
+    height: 350px;
+    gap: 40px;
+}
+
+.box-text-wrapper {
+  display: flex;
+  flex-direction: column;
+  /* align-items: center; */
+  width: 150px;
+}
+
+.box {
+  background: none;
+  border: 3.5px solid #3882f6;
+  width: 150px;
+  height: 150px;
+  border-radius: 12px;
+  margin: 15px 0 0 0;
+}
+
+.boxSubtitle {
+    font-size: 16px;
+    color: #1F2937;
+    margin: 10px 0 0 0;
+    text-align: center;
+}
+
+.quoteContainer {
+    background-color: #E5E7EB;
+    display: flex;
+    align-items: center;
+    height: 275px;
+    padding: 125px 350px 100px 350px;
+    flex-wrap: wrap;
+}
+
+.quoteText {
+    margin: 0px;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 300;
+    text-align: left;
+    width: 100%;
+}
+
+.quoteAuthor {
+    margin: 0px;
+    color: #1F2937;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: right;
+    width: 100%;
+}
+
+.callToActionMainContainer {
+    height: auto;
+    padding: 100px 250px 100px 250px;
+
+}
+
+.callToActionContainer {
+    background-color: #3882f6;
+    height:auto;
+    display: flex;
+    justify-content: space-between;
+    border-radius: 8px;
+    padding: 50px 100px;
+    align-items: center;
+}
+
+.ctaText {
+    color: #F9FAF8;
+    width: 70%;
+}
+
+.callToActionText {
+    font-size: 18px;
+    font-weight: 900;
+    margin: 0px;
+}
+
+.callToActionSubtext {
+    font-size: 16px;
+    font-weight: 400;
+    margin: 0px;
+}
+
+.ctaButton {
+    background-color: transparent;
+    color: #F9FAF8;
+    border: solid 2px #F9FAF8;
+    padding: 8px 32px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    height: 35px;
+}
+
+.footerContainer {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 90px;
+}
